@@ -1,0 +1,395 @@
+body {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   background-size: 100vw 100vh ;
+}
+
+.contenedor-principal {
+    width: 100%;
+}
+
+.bloque-cabecera {
+    display: flex !important; /* El !important asegura que nada lo sobreescriba */
+    flex-direction: row;      /* Fuerza que sea una fila */
+    align-items: center;      /* Centra el texto con la mitad de la foto */
+    padding: 20px;            /* Separación del borde de la pantalla */
+    gap: 15px;                /* Espacio entre foto y texto */
+}
+.florcita {
+    width: 80px;              /* Ajusta el tamaño a tu gusto */
+    height: auto;
+    display: block;           /* Evita espacios extraños debajo de la imagen */
+    border-radius: 10%;
+     margin-left: -1310px;
+
+}
+.mariposa {
+    width: 40px;
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    margin-left: 710px;
+    
+    /* Agrega esto: */
+    margin-top: -60px; /* Prueba con -5px, -10px o -20px hasta que quede donde quieres */
+}
+.corazon {
+    width: 40px;
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    margin-left: -110px;
+    
+    /* Agrega esto: */
+    margin-top: -60px; /* Prueba con -5px, -10px o -20px hasta que quede donde quieres */
+}
+.verde {
+    width: 40px;
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    margin-left: 400px;
+    
+    /* Agrega esto: */
+    margin-top: -30px; /* Prueba con -5px, -10px o -20px hasta que quede donde quieres */
+}
+
+.leaf {
+    width: 40px;
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    margin-left: -600px;
+    
+    /* Agrega esto: */
+    margin-top: -35px; /* Prueba con -5px, -10px o -20px hasta que quede donde quieres */
+}
+
+
+
+.foto-esquina {
+    width: 280px;              /* Ajusta el tamaño a tu gusto */
+    height: auto;
+    display: block;           /* Evita espacios extraños debajo de la imagen */
+    border-radius: 10%;
+}
+
+.titulo {
+    font-family: "MV Boli", cursive;
+    font-size: 24px;
+    margin: 0;                /* Elimina el margen que empuja hacia abajo */
+    white-space: nowrap;      /* Evita que el texto se rompa en dos líneas */
+    color: #bf6ccf;
+  text-shadow: 2px 2px 5px rgb(187, 159, 177);
+
+  border-bottom: 3px solid #bf6ccf; /* Grosor, estilo y color morado */
+    padding-bottom: 13px;             /* Espacio entre el texto y la línea */
+    display: inline-block;
+    border-radius: 5%;
+}
+.columna-texto {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+}
+
+.titulo {
+    font-family: "MV Boli", cursive;
+    font-size: 24px;
+    margin: 0;
+    white-space: nowrap;
+    color: #bf6ccf;
+    text-shadow: 2px 2px 5px rgb(187, 159, 177);
+    border-bottom: 3px solid #bf6ccf;
+    padding-bottom: 13px;
+    /* Quitamos display: inline-block; para que Flexbox lo maneje mejor */
+}
+
+.subtexto {
+    font-family: "Marck Script", cursive;
+    font-size: 20px;
+    color: #bf6ccf;
+    text-shadow: 2px 2px 5px rgb(187, 159, 177);
+    margin-top: 10px; /* Esto lo separa de la línea morada hacia abajo */
+    margin-left: 5px;
+}
+.foto-abajo {
+    width: 350px;              /* Ajusta el tamaño a tu gusto */
+    height: 150px;
+    display: block;           /* Evita espacios extraños debajo de la imagen */
+    border-radius: 20%;
+    padding: 20px; 
+}
+.foto-alado {
+    width: 350px;
+    height: 150px;
+    display: block;
+    border-radius: 20%;
+    padding: 20px;
+    
+    /* Agrega esto: */
+    margin-left: 400px; /* Aumenta este número para moverla más a la derecha */
+    transform: translate(50px, -207px);
+}
+
+.foto-aaa {
+    width: 350px;
+    height: 150px;
+    display: block;
+    border-radius: 20%;
+    padding: 20px;
+    
+    /* Agrega esto: */
+    margin-left: 400px; /* Aumenta este número para moverla más a la derecha */
+    transform: translate(500px, -395px);
+}
+
+
+.foto-aa {
+    width: 350px;
+    height: 150px;
+    display: block;
+    border-radius: 20%;
+    padding: 20px;
+    
+    /* Agrega esto: */
+    margin-left: 400px; /* Aumenta este número para moverla más a la derecha */
+    transform: translate(-406px, -395px);
+}
+
+.foto-a {
+    width: 350px;
+    height: 150px;
+    display: block;
+    border-radius: 20%;
+    padding: 20px;
+    
+    /* Agrega esto: */
+    margin-left: 400px; /* Aumenta este número para moverla más a la derecha */
+    transform: translate(45px, -583px);
+}
+.foto-e {
+    width: 350px;
+    height: 150px;
+    display: block;
+    border-radius: 20%;
+    padding: 20px;
+    
+    /* Agrega esto: */
+    margin-left: 400px; /* Aumenta este número para moverla más a la derecha */
+    transform: translate(500px, -773px);
+}
+.foto-esquina2 {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 20px;                /* Distancia desde arriba */
+    right: 20px;              /* Distancia desde la derecha */
+    
+    width: 190px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+
+.animatedText{
+    font-family: ink free;
+    position: absolute;
+    top: 800px;
+    right: 900px;
+    color: darkgreen;
+    text-transform: uppercase;
+    background-image: linear-gradient(-250deg, #1dac1d 0%, #d2fdcd 50%, #df9aff 100%);
+    background-size: auto auto;
+    background-clip: border-box;
+    background-size: 200% auto;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    animation: bgText 2.5s linear infinite;
+    font-size: 2.3m;
+}
+@keyframes bgText {
+    to {
+        background-position: 200% center;
+    }
+}
+
+.fotoplanta {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 1240px;                /* Distancia desde arriba */
+    right: 20px;              /* Distancia desde la derecha */
+    
+    width: 190px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+.fotoplanta2 {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 1372px;                /* Distancia desde arriba */
+    right: 20px;              /* Distancia desde la derecha */
+    
+    width: 190px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+.fotodj {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 930px;                /* Distancia desde arriba */
+    right: 1000px;              /* Distancia desde la derecha */
+    
+    width: 339px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+.fotoplanta3 {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 772px;                /* Distancia desde arriba */
+    right: 20px;              /* Distancia desde la derecha */
+    
+    width: 460px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+.fotocata {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 1372px;                /* Distancia desde arriba */
+    right: 930px;              /* Distancia desde la derecha */
+    
+    width: 190px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+
+.pp{
+    color: #3a6820;
+    text-shadow: 2px 2px 5px rgb(102, 158, 102);
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 927px;                /* Distancia desde arriba */
+    right: 480px;   
+}
+
+.fotobrando {
+    position: absolute;       /* La saca del flujo para moverla libremente */
+    top: 1400px;                /* Distancia desde arriba */
+    right: 1100px;              /* Distancia desde la derecha */
+    
+    width: 80px;             /* El tamaño que definiste */
+    height: auto;
+    display: block;
+    border-radius: 10%;
+    z-index: 10;              /* Asegura que esté por encima de otros elementos */
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e3014;
+    overflow: hidden;
+    transform: scale(1.5);
+    padding: 15px 40px;
+    border: none;
+    outline: none;
+    color: rgb(1, 41, 6);
+    
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+ 
+    text-decoration: none; 
+    margin-top: 100px; 
+    font-family: sans-serif;
+}
+
+.btn::before {
+    content: "";
+    background: linear-gradient(
+        45deg,
+        #24803b, #f8aad5, #da94c2, #beebac,
+        #24803b, #e699aa, #24803b, #e2f1a0
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%; /* Bajado de 600% a 400% para que fluya mejor */
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 1; /* Déjalo en 0 si quieres que brille solo al tocarlo */
+}
+
+
+@keyframes glowing {
+    0% { background-position: 0 0; }
+    50% { background-position: 400% 0; }
+    100% { background-position: 0 0; }
+}
+
+
+
+.btn:hover::before { opacity: 1; }
+
+::-webkit-scrollbar {
+    width: 8px; 
+}
+
+::-webkit-scrollbar-track {
+    background: transparent; 
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--envelope-cover); 
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--heart-color); 
+}
+
+
+
+@media  screen and  (max-width: 400px){
+    .container {
+        width: 300px;
+    }
+
+    
+    .envelope-wrapper > .envelope {
+        position: relative;
+        width: 300px;
+        height: 250px;
+    }
+
+    .tap-left,
+    .tap-right{
+        width: 100%;
+    }
+
+    
+    .envelope-wrapper > .envelope::before {
+        border-top: 150px solid var(--envelope-tab);
+        border-right: 150px solid transparent;
+        border-left: 150px solid transparent;
+}
+
+}
+
+
+

@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 0;
+    background: url("./static/fondo.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   background-size: 100vw 100vh ;
+}
+.navbar-franja {
+  width: 100%;
+  height: 60px;            /* Ajusta la altura si el texto es grande */
+  background-color: #bb2a2a;
+  color: white;            /* Color del texto */
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  /* Esto centra el contenido */
+  display: flex;           
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;     /* Centra verticalmente */
+  
+  font-family: 
+Freestyle Script;
+font-size: 29px;
+}
+
+.carousel {
+    margin: 300px auto;
+    position:relative;
+    z-index: 1;
+    width: 90%;
+    border: 5px solid rgb(161, 23, 23);
+    display: flex;
+    overflow: hidden; /* Mantenlo oculto para el efecto infinito */
+    background-color: #6d0e0e; /* Para ver mejor el área */
+}
+
+.group {
+    display: flex;
+    flex-shrink: 0; /* Obligatorio: evita que el grupo se comprima */
+    gap: 1em;       /* Este es el único espacio que debe existir */
+    padding-right: 1em; /* IMPORTANTE: Debe ser igual al gap para que no haya salto */
+    animation: spin 30s infinite linear; /* Aumenté a 10s para que no vaya tan rápido */
+}
+.contenedor-padre {
+    position: relative; /* Esto es el "ancla" para el texto */
+    width: 100%;
+}
+
+.titulo-carrusel {
+    color: rgb(235, 235, 235);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+    position: absolute;   /* Flota sobre el diseño */
+    width: 100%;          /* Para poder centrarlo */
+    text-align: center;
+    /* AJUSTA ESTO PARA MOVER EL TEXTO: */
+    top: 98px;           /* Cuanto menor sea el número, más arriba estará */
+    margin: 0;            /* Quitamos márgenes que empujen */
+    font-family: Goudy Old Style;
+    pointer-events: none; /* Hace que el texto sea "fantasma" y no estorbe al mouse */
+}
+
+/* --- TUS REGLAS ORIGINALES CON 2 AJUSTES --- */
+.card {
+    width: 5em;
+    height: 5em;
+    padding: 0;           /* CAMBIO: 1em a 0 para que la foto llegue al borde */
+    background: rgb(126, 5, 5);
+    font-size: 3rem;
+    border-radius: .2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: hidden;     /* AGREGADO: Para que la foto no se salga de las esquinas redondeadas */
+}
+
+/* --- ESTO ES LO QUE HARÁ EL AJUSTE DE LAS FOTOS --- */
+.card img {
+    width: 100%;          /* Ocupa todo el ancho del cuadro */
+    height: 100%;         /* Ocupa todo el alto del cuadro */
+    object-fit: cover;    /* Hace que la foto llene el espacio sin deformarse */
+    display: block;       /* Quita espacios extraños abajo */
+}
+
+/* --- TU ANIMACIÓN ORIGINAL --- */
+@keyframes spin {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
